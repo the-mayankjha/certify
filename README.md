@@ -64,21 +64,21 @@ Certify/
 ```mermaid
 graph TD
     User((User))
-    subgraph Frontend [Frontend (React + Vite)]
+    subgraph Frontend ["Frontend (React + Vite)"]
         UI[User Interface]
         Auth_FE[Auth Service]
         API_FE[API Service]
     end
 
-    subgraph Backend [Backend (Node.js + Express)]
+    subgraph Backend ["Backend (Node.js + Express)"]
         Server[Server Entry]
         Routes[Routes]
         Controllers[Controllers]
         Services_BE[Services]
     end
 
-    subgraph External [External Services]
-        Firebase[Firebase (Auth & Storage)]
+    subgraph External ["External Services"]
+        Firebase["Firebase (Auth & Storage)"]
         MongoDB[(MongoDB)]
     end
 
